@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SWT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Flashcard App</h1>
+
+  <div class="controls">
+    <div class="language-toggle">
+      <button id="show-de">Deutsch</button>
+      <button id="show-en">English</button>
+      <button id="show-all">Alle/All</button>
+    </div>
+
+    <div class="navigation">
+      <button id="prev-card">Previous</button>
+      <span id="card-counter">1/14</span>
+      <button id="next-card">Next</button>
+    </div>
+
+    <button id="toggle-form-btn" class="toggle-form-btn">Add Flashcards</button>
+  </div>
+
+  <div class="flashcard-form" id="flashcard-form">
+    <h2>Add New Flashcard</h2>
+    <div class="form-group">
+      <label for="front-de">Front (German):</label>
+      <input type="text" id="front-de" placeholder="Frage oder Begriff...">
+    </div>
+    <div class="form-group">
+      <label for="back-de">Back (German):</label>
+      <textarea id="back-de" rows="3" placeholder="Antwort oder Definition..."></textarea>
+    </div>
+    <div class="form-group">
+      <label for="front-en">Front (English):</label>
+      <input type="text" id="front-en" placeholder="Question or term...">
+    </div>
+    <div class="form-group">
+      <label for="back-en">Back (English):</label>
+      <textarea id="back-en" rows="3" placeholder="Answer or definition..."></textarea>
+    </div>
+    <div class="form-controls">
+      <button id="add-card">Add Flashcard</button>
+      <button id="cancel-add">Cancel</button>
+    </div>
+  </div>
+
+  <div class="flashcard-container">
+    <div class="flashcard" id="current-flashcard">
+      <div class="flashcard-inner">
+        <div class="flashcard-front">
+          <span class="language-tag">DE</span>
+          <div class="flashcard-content"></div>
+        </div>
+        <div class="flashcard-back">
+          <span class="language-tag">DE</span>
+          <div class="flashcard-content"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
